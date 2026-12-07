@@ -1,29 +1,23 @@
-import iphone11 from "../assets/images/home/iphone11-bg.jpg";
-import iphone11Pro from "../assets/images/home/iphone11-pro-bg.jpg";
+import React from "react";
 
-function PromoHero() {
+function PromoHero({ promos }) {
   return (
-    <>
-      <section className="second-container">
-        <img src={iphone11Pro} alt="iPhone 11 Pro" className="hero-image" />
-        <div className="hero-text">
-          <h1>iPhone 11 Pro</h1>
-          <p>Pro cameras. Pro display. Pro performance.</p>
-          <a href="https://www.apple.com/iphone/">Learn more </a>
-          <a href="https://www.apple.com/shop/buy-iphone">Buy </a>
-        </div>
-      </section>
-      <section className="second-container">
-        <img src={iphone11} alt="iPhone 11" className="hero-image" />
-        <div className="hero-text">
-          <h1 id="black">iPhone 11</h1>
-          <p id="black">Just the right amount of everything.</p>
-          <a href="#">Learn more </a>
-          <a href="#">Buy </a>
-        </div>
-      </section>
-    </>
+    <section>
+      {promos.map((promo) => (
+        <section className="second-container" key={promo.id}>
+          <img src={promo.image} alt={promo.title} className="hero-image" />
+          <div className="hero-text">
+            <h1 id={promo.dark ? "black" : undefined}>{promo.title}</h1>
+            <p id={promo.dark ? "black" : undefined}>{promo.text}</p>
+            <a href={promo.learnUrl}>Learn more </a>
+            <a href={promo.buyUrl}>Buy </a>
+          </div>
+        </section>
+      ))}
+    </section>
   );
 }
 
+// how do I change it to this functional component?
+// The code you provided is already a functional component. However, if you want to ensure it follows best practices and is clean, here’s a slightly refined version of your `PromoHero` functional component:
 export default PromoHero;
