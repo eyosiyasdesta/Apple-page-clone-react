@@ -1,16 +1,84 @@
-# React + Vite
+# 🍎 Apple Home Page Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A pixel-focused clone of the Apple home page, built with **React + Vite**.
+Made for practice: class components, props, and clean data separation.
 
-Currently, two official plugins are available:
+## ✨ What's inside
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🧭 **Header**: top nav bar
+- 🚀 **LaunchHero**: big product launch banner
+- 🎯 **PromoHero**: promo sections
+- 🛍️ **ProductCard**: reusable product tiles
+- 🦶 **Footer**: links and legal stuff
 
-## React Compiler
+## 🛠️ Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React (class components + props)
+- Vite
+- CSS
+- ESLint
 
-## Expanding the ESLint configuration
+## 📁 Project structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+apple-project/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── LaunchHero.jsx
+│   │   ├── PromoHero.jsx
+│   │   ├── ProductCard.jsx
+│   │   └── Footer.jsx
+│   ├── data/          # all content lives here, not in App.jsx
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+└── package.json
+```
+
+## 🚀 Getting started
+
+```bash
+# clone
+git clone <your-repo-url>
+cd apple-project
+
+# install
+npm install
+
+# run dev server
+npm run dev
+```
+
+Open `http://localhost:5173` 🎉
+
+## 📦 Scripts
+
+| Command           | What it does           |
+| ----------------- | ---------------------- |
+| `npm run dev`     | Start dev server (HMR) |
+| `npm run build`   | Production build       |
+| `npm run preview` | Preview the build      |
+| `npm run lint`    | Run ESLint             |
+
+##  What I practiced
+
+- Class components and passing data with props
+- Splitting UI into small reusable components
+- Moving data out of `App.jsx` into `src/data`
+- Layout and styling of a real-world page
+
+## 🗺️ Roadmap
+
+- [ ] Make it fully responsive
+- [ ] Add hover and transition polish
+- [ ] Deploy (GitHub Pages / Vercel)
+
+## ⚠️ Disclaimer
+
+Educational project only. Not affiliated with Apple Inc. All trademarks belong to their owners.
+
+## 👤 Author
+
+**Eyosi**: Software Engineering student @ ASTU
