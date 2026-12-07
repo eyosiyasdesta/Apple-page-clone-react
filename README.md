@@ -1,4 +1,4 @@
-# 🍎 Apple Home Page Clone
+# Apple Home Page Clone
 
 A pixel-focused clone of the Apple home page, built with **React + Vite**.
 Made for practice: class components, props, and clean data separation.
@@ -11,7 +11,7 @@ Made for practice: class components, props, and clean data separation.
 - 🛍️ **ProductCard**: reusable product tiles
 - 🦶 **Footer**: links and legal stuff
 
-## 🛠️ Tech stack
+## Tech stack
 
 - React (class components + props)
 - Vite
@@ -37,7 +37,7 @@ apple-project/
 └── package.json
 ```
 
-## 🚀 Getting started
+## Getting started
 
 ```bash
 # clone
@@ -62,7 +62,7 @@ Open `http://localhost:5173` 🎉
 | `npm run preview` | Preview the build      |
 | `npm run lint`    | Run ESLint             |
 
-##  What I practiced
+## What I practiced
 
 - Class components and passing data with props
 - Splitting UI into small reusable components
