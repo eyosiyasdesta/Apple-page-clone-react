@@ -310,3 +310,10 @@ footer {
     padding: 0 8px;
   }
 }
+#mac-card .inside-text {
+  position: static;
+  transform: none;
+}
+#mac-card #down {
+  padding-top: 10px;
+}

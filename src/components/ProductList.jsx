@@ -1,5 +1,5 @@
 import React from "react";
-import ProductCard from "../../../Card/ProductCard";
+import ProductCard from "./ProductCard";
 
 class ProductList extends React.Component {
   render() {

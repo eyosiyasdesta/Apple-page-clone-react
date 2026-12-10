@@ -11,17 +11,19 @@ import launchHero from "./data/launchHeroData";
 import promos from "./data/promoData";
 import products from "./data/productsData";
 import { disclaimer, footerColumns } from "./data/footerData";
+import Youtube from "./components/YouTube/Youtube";
 
 class App extends React.Component {
   render() {
     return (
-      <div className="App">
+      <main className="App">
         <Header logo={logo} links={links} />
         <LaunchHero {...launchHero} />
         <PromoHero promos={promos} />
         <ProductList products={products} />
+        <Youtube />
         <Footer disclaimer={disclaimer} columns={footerColumns} />
-      </div>
+      </main>
     );
   }
 }

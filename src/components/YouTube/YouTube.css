@@ -1,0 +1,23 @@
+.youtube-section {
+  max-width: 980px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+.video-card a {
+  text-decoration: none;
+  padding: 0;
+}
+.video-card img {
+  width: 100%;
+  display: block;
+}
+.video-card h3 {
+  font-size: 15px;
+  color: #222;
+  margin-top: 8px;
+}
