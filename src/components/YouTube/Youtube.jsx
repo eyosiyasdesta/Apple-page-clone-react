@@ -2,12 +2,12 @@ import { useState, useEffect } from "react";
 import "./YouTube.css";
 
 const API_KEY = import.meta.env.VITE_YT_API_KEY;
-const CHANNEL_ID = "UCE_M8A5yxnLfW0KghEeajjw"; // copy the full id from your API Explorer request
+const CHANNEL_ID = import.meta.env.VITE_YT_CHANNEL_ID; // copy the full id from your API Explorer request
 
 const URL =
   "https://www.googleapis.com/youtube/v3/search" +
-  `?part=snippet&channelId=UCE_M8A5yxnLfW0KghEeajjw` +
-  `&maxResults=6&order=date&type=video&key=AIzaSyAr9CSx9ncVYl03THybB0P3m33uvySSs00`;
+  `?part=snippet&channelId=${CHANNEL_ID}` +
+  `&maxResults=6&order=date&type=video&key=${API_KEY}`;
 
 function Youtube() {
   const [videos, setVideos] = useState([]);
